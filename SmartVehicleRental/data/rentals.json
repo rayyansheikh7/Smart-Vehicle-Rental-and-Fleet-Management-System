@@ -1,0 +1,52 @@
+[
+    {
+        "id": "R1",
+        "customer_id": "Q101",
+        "vehicle_id": "C401",
+        "customer": "Jack",
+        "vehicle": "M7",
+        "days": 5,
+        "amount": 40000.0,
+        "returned": true
+    },
+    {
+        "id": "R2",
+        "customer_id": "Q101",
+        "vehicle_id": "C401",
+        "customer": "Jack",
+        "vehicle": "M7",
+        "days": 4,
+        "amount": 32000.0,
+        "returned": true
+    },
+    {
+        "id": "R3",
+        "customer_id": "Q101",
+        "vehicle_id": "C201",
+        "customer": "Jack",
+        "vehicle": "A6",
+        "days": 4,
+        "amount": 20000.0,
+        "returned": true
+    },
+    {
+        "id": "R4",
+        "customer_id": "Q101",
+        "vehicle_id": "B201",
+        "customer": "Jack",
+        "vehicle": "TZXR200",
+        "days": 3,
+        "amount": 16200.0,
+        "returned": true
+    },
+    {
+        "id": "R5",
+        "customer_id": "Q101",
+        "vehicle_id": "V201",
+        "customer": "Jack",
+        "vehicle": "A-Class",
+        "days": 2,
+        "amount": 9600.0,
+        "returned": true
+    }
+]

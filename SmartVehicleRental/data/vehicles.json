@@ -1,0 +1,101 @@
+[
+    {
+        "id": "V01",
+        "brand": "Toyota",
+        "model": "Corolla",
+        "year": 2022,
+        "rate": 3000.0,
+        "available": true,
+        "type": "Car"
+    },
+    {
+        "id": "V101",
+        "brand": "Toyota",
+        "model": "Corolla",
+        "year": 2022,
+        "rate": 3000,
+        "available": true,
+        "type": "Car"
+    },
+    {
+        "id": "V102",
+        "brand": "Honda",
+        "model": "Civic",
+        "year": 2023,
+        "rate": 4000,
+        "available": true,
+        "type": "Car"
+    },
+    {
+        "id": "V103",
+        "brand": "Yamaha",
+        "model": "YBR",
+        "year": 2021,
+        "rate": 1500,
+        "available": true,
+        "type": "Bike"
+    },
+    {
+        "id": "V104",
+        "brand": "Suzuki",
+        "model": "Every",
+        "year": 2022,
+        "rate": 5000,
+        "available": true,
+        "type": "Van"
+    },
+    {
+        "id": "R303",
+        "brand": "YAMAHA",
+        "model": "RZ8",
+        "year": 2025,
+        "rate": 4000.0,
+        "available": true,
+        "type": "Bike"
+    },
+    {
+        "id": "C401",
+        "brand": "BMW",
+        "model": "M7",
+        "year": 2025,
+        "rate": 8000.0,
+        "available": true,
+        "type": "Car"
+    },
+    {
+        "id": "C201",
+        "brand": "AUDI",
+        "model": "A6",
+        "year": 2022,
+        "rate": 5000.0,
+        "available": true,
+        "type": "Car"
+    },
+    {
+        "id": "B201",
+        "brand": "BMW",
+        "model": "TZXR200",
+        "year": 2023,
+        "rate": 6000.0,
+        "available": true,
+        "type": "Bike"
+    },
+    {
+        "id": "V201",
+        "brand": "Mercedes",
+        "model": "A-Class",
+        "year": 2021,
+        "rate": 4000.0,
+        "available": true,
+        "type": "Van"
+    },
+    {
+        "id": "V001",
+        "brand": "VOLKSWAGEN",
+        "model": "Sport",
+        "year": 2023,
+        "rate": 3000.0,
+        "available": true,
+        "type": "Car"
+    }
+]

@@ -1,0 +1,11 @@
+[
+    {
+        "id": "5020",
+        "brand": "TOYOTA",
+        "model": "COROLLA",
+        "year": 2017,
+        "rate": 3000.0,
+        "available": true,
+        "type": "Car"
+    }
+]

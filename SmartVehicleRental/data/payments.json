@@ -1,0 +1,32 @@
+[
+    {
+        "id": "P1",
+        "rental_id": "R1",
+        "amount": 40000.0,
+        "status": "Paid"
+    },
+    {
+        "id": "P2",
+        "rental_id": "R2",
+        "amount": 32000.0,
+        "status": "Paid"
+    },
+    {
+        "id": "P3",
+        "rental_id": "R5",
+        "amount": 9600.0,
+        "status": "Paid"
+    },
+    {
+        "id": "P4",
+        "rental_id": "R4",
+        "amount": 16200.0,
+        "status": "Paid"
+    },
+    {
+        "id": "P5",
+        "rental_id": "R3",
+        "amount": 20000.0,
+        "status": "Paid"
+    }
+]
