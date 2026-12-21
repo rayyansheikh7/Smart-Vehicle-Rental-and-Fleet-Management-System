@@ -1,2 +1,3 @@
 # Smart-Vehicle-Rental-and-Fleet-Management-System
-My final project for course OOP in 3rd sem
+Smart Vehicle Rental And Fleet Management is a command-line based Python application developed to manage the basic operations of a vehicle rental business. The system allows an operator to register vehicles and customers, rent available vehicles, process vehicle returns, record payments and view fleet and business statistics.
+The application is divided into multiple Python modules. Each module is responsible for a particular part of the system, which makes the program easier to understand, maintain and extend. The system stores its records in JSON files so that information can be loaded again when the application is restarted.
